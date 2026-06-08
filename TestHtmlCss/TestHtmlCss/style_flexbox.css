@@ -1,0 +1,84 @@
+/* === Styles généraux === */
+body {
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+h2 {
+  color: #0057b8;
+}
+
+.exemple {
+  margin-bottom: 40px;
+}
+
+/* === Style commun des containers === */
+.container {
+  display: flex; /* Le cœur de Flexbox */
+  border: 2px dashed #bbb;
+  padding: 10px;
+  margin: 10px 0;
+  background: white;
+  gap: 10px; /* espace entre les éléments */
+}
+
+/* === Style des items === */
+.item {
+  background-color: #4da3ff;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  border-radius: 8px;
+  max-width: 10%;
+  flex: 1; /* pour que chaque item prenne un espace équitable */
+}
+
+/* === 1. Base === */
+.base {
+  /* justify-content: flex-end;  */
+  justify-content: flex-start;
+}
+
+/* === 2. Direction === */
+.row {
+  flex-direction: row;
+}
+
+.column {
+  flex-direction: column;
+}
+
+/* === 3. Justify-content === */
+.space-between {
+  justify-content: space-between;
+  /* justify-content: space-around; */
+}
+
+.center {
+  justify-content: center;
+}
+
+/* === 4. Align-items === */
+.align {
+  /* align-items: flex-start; */
+  /* align-items: center; */
+  /* align-items: stretch; */
+  /* align-items: flex-end; */
+  height: 150px;
+}
+
+.align .tall {
+  height: 80px;
+  background-color: #3d8bff;
+}
+
+.align .short {
+  height: 30px;
+  background-color: #66b3ff;
+}
+

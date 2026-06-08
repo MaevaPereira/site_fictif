@@ -1,0 +1,53 @@
+body {
+  font-family: sans-serif;
+  margin: 40px;
+}
+
+.boite {
+  width: 150px;
+  height: 100px;
+  margin: 20px;
+  background-color: lightcoral;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+/* Static : position par défaut */
+.static {
+  position: static; /* valeur par défaut */
+}
+
+/* Relative : bouge par rapport à sa position normale */
+.relative {
+  position: relative;
+  top: 200px;
+  left: 600px;
+  background-color: lightseagreen;
+}
+
+/* Absolute : bouge par rapport au parent positionné */
+.absolute {
+  position: absolute;
+  top: 200px;
+  left: 600px;
+  background-color: cornflowerblue;
+}
+
+/* Fixed : reste toujours à la même position à l’écran */
+.fixed {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: orange;
+}
+
+/* Sticky : reste "collé" en haut quand on défile */
+.sticky {
+  position: sticky;
+  top: 0;
+  background-color: purple;
+}

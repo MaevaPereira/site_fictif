@@ -1,0 +1,82 @@
+/*Toute la page prend 100 % de la hauteur */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/*Les lignes occupent des fractions égales de la hauteur totale */
+.ligne {
+  width: 100%;
+  height: 25%;  /* chaque ligne prend 25 % de la hauteur de la page (4 lignes) */
+  display: block;  /* ligne classique */
+}
+
+/*Boîtes à l’intérieur des lignes */
+.box {
+  float: left;  /* pour les mettre côte à côte */
+  height: 100%;  /* chaque boîte prend toute la hauteur de sa ligne */
+  display: flex;  /* pour centrer le texte facilement */
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/*Largeurs spécifiques des boîtes par ligne */
+
+/* Ligne 1 : 100 % */
+.box1 {
+  width: 100%;
+  background-color: crimson;
+}
+
+/* Ligne 2 : 2 colonnes 50 % */
+.box2 {
+  width: 50%;
+  background-color: royalblue;
+}
+
+.box3 {
+  width: 50%;
+  background-color: mediumseagreen;
+}
+
+/* Ligne 3 : 4 colonnes 25 % */
+.box4 {
+  width: 25%;
+  background-color: orange;
+}
+
+.box5 {
+  width: 25%;
+  background-color: purple;
+}
+
+.box6 {
+  width: 25%;
+  background-color: teal;
+}
+
+.box7 {
+  width: 25%;
+  background-color: rgb(112, 45, 79);
+}
+
+/* Ligne 4 : 3 colonnes 33.33 % */
+.box8 {
+  width: 33.33%;
+  background-color: rgb(167, 46, 214);
+}
+
+.box9 {
+  width: 33.33%;
+  background-color: rgb(194, 17, 156);
+}
+
+.box10 {
+  width: 33.33%;
+  background-color: rgb(248, 20, 180);
+}

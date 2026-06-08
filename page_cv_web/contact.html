@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="banner">
+            <h1>Formulaire de Contact</h1>
+        </div>
+    </header>
+
+    <main>
+        <form action="https://httpbin.org/post" method="post">
+            <fieldset>
+                <legend>Vos coordonnées</legend>
+                <label for="prenom"> Prénom </label>
+                <input type="text" name="prenom" id="prenom" required>
+
+                <label for="nom"> Nom</label>
+                <input type="text" name="nom" id="nom" required>
+
+                <label for="mail"> Adresse e-mail</label>
+                <input type="text" name="mail" id="mail" autofocus required>
+
+                <label for="telephone"> Téléphone</label>
+                <input type="text" name="telephone" id="telephone" required>
+            </fieldset>
+
+
+            <fieldset>
+                <legend>Comment voulez-vous être contacté?</legend>
+
+                <label for="tel"> telephone </label>
+                <input type="checkbox" id="tel" name="comment" value="tel">
+
+                <label for="e_mail"> mail </label>
+                <input type="checkbox" id="e_mail" name="comment" value="e_mail">
+            </fieldset>
+
+            <fieldset>
+                <legend>Statut:</legend>
+
+                <label for="statutpro"> Professionnel </label>
+                <input type="radio" id="statutpro" name="statutpro" value="professionel">
+<!--id = style css-->
+                <label for="statut"> Particulier </label>
+                <input type="radio" id="statut" name="statut" value="particulier">
+            </fieldset>
+
+
+            <fieldset>
+                <legend>Contact</legend>
+
+                <label for="commentaire"> Commentaires/Questions:</label>
+                <textarea rows="10" cols="20" name="commentaire" id="commentaire"></textarea>
+                <input type="submit" value="Envoyer">
+            </fieldset>
+        </form>
+    </main>
+
+
+</body>
+
+</html>

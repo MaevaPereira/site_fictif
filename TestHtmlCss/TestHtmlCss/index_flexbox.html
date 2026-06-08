@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flexbox</title>
+  <link rel="stylesheet" href="style_flexbox.css" />
+</head>
+
+<body>
+  <h1>Comprendre Flexbox en CSS</h1>
+
+  <section class="exemple">
+    <h2>1. Affichage de base en flex</h2>
+    <div class="container base">
+      <div class="item">1</div>
+    </div>
+  </section>
+
+  <section class="exemple">
+    <h2>2. Direction : row / column</h2>
+    <div class="container row">
+      <div class="item">Row 1</div>
+      <div class="item">Row 2</div>
+      <div class="item">Row 3</div>
+    </div>
+
+    <div class="container column">
+      <div class="item">Col 1</div>
+      <div class="item">Col 2</div>
+      <div class="item">Col 3</div>
+    </div>
+  </section>
+
+  <section class="exemple">
+    <h2>3. Justify-content (axe principal)</h2>
+    <div class="container space-between">
+      <div class="item">A</div>
+      <div class="item">C</div>
+    </div>
+
+    <div class="container center">
+      <div class="item">A</div>
+    </div>
+  </section>
+
+  <section class="exemple">
+    <h2>4. Align-items (axe secondaire)</h2>
+    <div class="container align">
+      <div class="item tall">Haut</div>
+      <div class="item">Milieu</div>
+      <div class="item short">Bas</div>
+    </div>
+  </section>
+</body>
+
+</html>

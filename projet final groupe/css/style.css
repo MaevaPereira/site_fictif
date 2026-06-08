@@ -1,0 +1,284 @@
+html {
+    background-color: rgb(65, 65, 65);
+}
+
+
+nav {
+    background-image: linear-gradient(to right, #4F0002, #FF9C54);
+    display: flex;
+    justify-content: flex-end;
+    border-radius: 7px;
+}
+
+.lien_nav {
+    color: white;
+    width: 10%;
+    text-decoration: none;
+}
+
+.page_actuelle {
+    border-width: 1px;
+    border-style: solid;
+    text-align: center;
+    width: 10%;
+    color: #4F0002;
+}
+
+.banner {
+    position: relative;
+}
+
+.logo {
+    width: 100px;
+    position: relative;
+    top: 30px;
+}
+
+.contact:hover,
+.accueil:hover,
+.equipe:hover,
+.catalogue:hover {
+    border-color: #4F0002;
+    color: #4F0002;
+    box-shadow: none;
+}
+
+.contact,
+.accueil,
+.equipe,
+.catalogue {
+    border-width: 1px;
+    border-style: solid;
+    text-align: center;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.7);
+}
+
+p,
+ul {
+    color: white;
+}
+
+/* Page accueil */
+
+.contenu_accueil {
+    display: flex;
+    margin-left: 2%;
+    justify-content: space-around;
+    margin-top: 2%;
+}
+
+.presentation_entreprise {
+    text-align: center;
+    margin: auto;
+}
+
+.slogan_entreprise {
+    color: white;
+}
+
+.texte_entreprise {
+    padding: 15px;
+}
+
+/* Page équipe */
+
+.equipe_main {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10%;
+}
+
+.equipier {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.avatar_image {
+    width: 45%;
+    border-radius: 50%;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.7);
+}
+
+.avatar_image:hover {
+    border-width: 2px;
+    border-style: solid;
+    border-color: #4F0002;
+    zoom: 99%;
+    box-shadow: none;
+}
+
+.citation {
+    color: white;
+}
+
+
+
+/* Pages CV */
+
+.titre_bandeau {
+    background-color: gray;
+    width: 100%;
+    color: white;
+    margin: 0px;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.presentation {
+    display: flex;
+    justify-content: space-around;
+}
+
+.presentation_photo {
+    border-radius: 50%;
+}
+
+.presentation_texte {
+    margin: auto;
+    color: white;
+    width: 60%;
+}
+
+.portfolio_contenu a {
+    text-decoration: none;
+}
+
+.corps {
+    display: flex;
+    justify-content: space-around;
+}
+
+.formation,
+.xp,
+.competences,
+.portfolio {
+    display: flex;
+    flex-direction: column;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 15px;
+    background-image: linear-gradient(to bottom right, #720019, #ff9c54);
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.7);
+    margin-top: 8px;
+    color: white;
+    padding: 5px;
+}
+
+.competences_contenu {
+    margin-left: 5%;
+}
+
+.competences_titre {
+    margin-bottom: 16px;
+    ;
+}
+
+.cv_gauche {
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Page contact */
+
+.prenom_nom {
+    display: flex;
+    justify-content: space-around;
+}
+
+
+.field_nom,
+.field_message,
+.field_animaux {
+    width: 40%;
+    border-radius: 15px;
+    background-image: linear-gradient(to bottom right, #720019, #ff9c54);
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.7);
+    margin-top: 8px;
+    margin-left: auto;
+    margin-right: auto;
+    color: white;
+}
+
+.fenetre_message {
+    width: 100%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.fenetre_prenom,
+.fenetre_nom {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.boutons {
+    margin-top: 8px;
+    margin-left: 30%;
+    margin-right: auto;
+}
+
+.bouton_indiv {
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.7);
+}
+
+
+
+/* Page Catalogue */
+
+.bouton_prix {
+    background-image: linear-gradient(to right, #cf4146, #FF9C54);
+    text-decoration: none;
+    color: white;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.7);
+}
+
+.bouton_prix:hover {
+    color: #4F0002;
+}
+
+.card-img-top {
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.7);
+}
+
+.card-img-top:hover {
+    border-width: 2px;
+    border-style: solid;
+    border-color: #4F0002;
+    zoom: 99%;
+    box-shadow: none;
+}
+
+/* Pages Produits */
+
+.p-3,
+.produit,
+.contenu_produit {
+    background-color: rgb(65, 65, 65);
+}
+
+.card-text {
+    color: black;
+}
+
+.card-footer {
+    text-align: right;
+}
+
+.card-body {
+    text-align: center;
+}
+
+.contenu_produit {
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+}
+
+.presentation_produit {
+    padding: 15px;
+}
+
+.prix, .panier {
+    background-image: linear-gradient(to right, #cf4146, #FF9C54);
+    text-align: right;
+}

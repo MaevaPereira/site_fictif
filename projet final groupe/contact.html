@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+    <meta charset="utf-8">
+    <link href="css/style.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Infos perso. & Contact</title>
+
+</head>
+
+<body>
+
+     <header>
+        <div class="banner">
+            <div>
+                <img class="logo" src="media/logo.png" alt="logo">
+            </div>
+
+            
+
+        </div>
+    </header>
+
+    <nav>
+
+        <a class="lien_nav" href="../accueil.html">
+            <div class="accueil">
+                Accueil
+            </div>
+        </a>
+
+        <a class="lien_nav" href="catalogue.html">
+            <div class="catalogue">
+                Catalogue
+            </div>
+        </a>
+        
+        <a class="lien_nav" href="../equipe.html">
+            <div class="equipe">
+                Equipe
+            </div>
+        </a>
+
+        <div class="page_actuelle">
+            Contact
+        </div>
+
+
+    </nav>
+
+    <h1 class="titre_bandeau">
+        Contact
+    </h1>
+
+    <form class="formulaire_contact" action="https://httpbin.org/post" target="_blank" method="post">
+
+        <fieldset class="field_nom">
+
+            <legend>
+                Qui êtes-vous ?
+            </legend>
+
+            <div class="prenom_nom">
+
+                <div class="contact_prenom">
+                    <label for="prenom">Prénom :</label><br>
+                    <input type="text" id="prenom" name="prenom" maxlength="20" size="20" class="fenetre_prenom" required><br>
+                </div>
+
+                <div class="contact_nom">
+                    <label for="nom">Nom :</label><br>
+                    <input type="text" id="nom" name="nom" maxlength="40" size="40" class="fenetre_nom" required><br>
+                </div>
+
+                <div class="genre">
+                    <input type="radio" id="homme" name="genre" value="homme">
+                    <label for="homme">Homme</label><br>
+                    <input type="radio" id="femme" name="genre" value="femme">
+                    <label for="femme">Femme</label><br>
+                    <input type="radio" id="pingouin" name="genre" value="pingouin">
+                    <label for="pingouin">Pingouin🐧</label>
+                </div>
+
+            </div>
+        
+        </fieldset>
+
+        <fieldset class="field_message">
+
+            <legend>
+                Votre message :
+            </legend>
+
+            <textarea class="fenetre_message" name="message" rows="15" required>
+
+            </textarea>
+
+        </fieldset>
+
+        <fieldset class="field_animaux">
+
+            <legend>
+                Vous aimez :
+            </legend>
+
+            <select name="animal" id="animal" class="animal">
+                <option value="chien">
+                    les chiens
+                </option>
+
+                <option value="chat">
+                    les chats
+                </option>
+
+                <option value="pigeon">
+                    les pigeons (vous êtes bizarre)
+                </option>
+
+                <option value="autre">
+                    d'autres animaux
+                </option>
+            </select>
+
+        </fieldset>
+
+        <div class="boutons">
+            <input class="bouton_indiv" type="reset" value="Reset">
+            <input class="bouton_indiv" type="submit" value="Envoyer !">
+        </div>
+
+    </form>
+
+</body>
+
+</html>
